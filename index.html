@@ -65,6 +65,42 @@
                 <div class="projects-grid">
                     <div class="project-card">
                         <div class="project-number">01</div>
+                        <h3 class="project-title">ARES — Autonomous Resilient Embedded Spacecraft System</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">C++20</span>
+                            <span class="tech-tag">CMake</span>
+                            <span class="tech-tag">FDIR</span>
+                            <span class="tech-tag">GoogleTest</span>
+                        </div>
+                        <p class="project-description">
+                            Deterministic C++20 spacecraft flight-software simulator focused on fault detection, bounded autonomous recovery, and post-mission replay. It models embedded-style resource limits and runs on a developer workstation. It is a simulator, not flight-certified software.
+                        </p>
+                        <div class="project-detail">
+                            <p class="project-detail-label">What I Built</p>
+                            <ul class="project-detail-list">
+                                <li>Periodic navigation, health, and communications tasks with deadline monitoring, FDIR, and SafeMode</li>
+                                <li>Chaos fault injection, primary-to-backup GPS failover, and navigation restart verified before recovery counts as success</li>
+                                <li>Binary flight recorder with CRC and an offline <code>ares-replay</code> tool that checks recorded mission history</li>
+                            </ul>
+                        </div>
+                        <div class="project-detail">
+                            <p class="project-detail-label">Results</p>
+                            <ul class="project-detail-list">
+                                <li>Version 1.0 with named fault scenarios, bounded flight-state tables, and deterministic campaign tests</li>
+                                <li>CI on Linux and Windows with clang-format, clang-tidy, and AddressSanitizer / UndefinedBehaviorSanitizer</li>
+                                <li>Educational alignment with selected NASA software engineering and assurance practices — not NASA certification or flight qualification</li>
+                            </ul>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/anthonyricevuto3-lab/ares" class="project-link" target="_blank" rel="noopener noreferrer">
+                                GitHub
+                                <span class="arrow">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-number">02</div>
                         <p class="project-org">Long Beach State Baseball · Dirtbags Data Team</p>
                         <h3 class="project-title">TrackMan Baseball Analytics Platform</h3>
                         <div class="project-tech">
@@ -103,7 +139,7 @@
                     </div>
 
                     <div class="project-card">
-                        <div class="project-number">02</div>
+                        <div class="project-number">03</div>
                         <h3 class="project-title">Pre-Flight Anomaly Detection</h3>
                         <div class="project-tech">
                             <span class="tech-tag">Python</span>
@@ -143,7 +179,7 @@
                     </div>
 
                     <div class="project-card">
-                        <div class="project-number">03</div>
+                        <div class="project-number">04</div>
                         <h3 class="project-title">Space Debris Risk Assessment</h3>
                         <div class="project-tech">
                             <span class="tech-tag">Python</span>
@@ -182,7 +218,7 @@
                     </div>
 
                     <div class="project-card">
-                        <div class="project-number">04</div>
+                        <div class="project-number">05</div>
                         <h3 class="project-title">Neil deGrasse Tyson AI Chatbot</h3>
                         <div class="project-tech">
                             <span class="tech-tag">FastAPI</span>
