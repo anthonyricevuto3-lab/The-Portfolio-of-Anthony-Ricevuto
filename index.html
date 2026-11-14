@@ -16,6 +16,7 @@
             <div class="logo">AR</div>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -43,15 +44,72 @@
                     </div>
                     <div class="about-card">
                         <p class="bio-text">
-                            I'm Anthony Ricevuto — a Computer Science student attending California State University, Long Beach, who blends technical problem-solving with creativity and exploration. I build systems at the intersection of data, 
-                            physics, and intelligence — from predicting satellite-debris risks to detecting anomalies in aircraft before they occur. In addition to my personal projects, I am a Software Engineer for the Long Beach State Baseball
-                             Team, building data pipelines that parse and analyze TrackMan sensor data to generate reports for coaches. These tools transform complicated pitch and hit information into simple analytics that inform in-game decisions
-                              and evaluations of each team player, melding my baseball foundation with my love for data engineering and analysis. It is not the code that makes me different, but the mentality. The discipline, focus, and strategy I 
-                              learned when I was playing college baseball I carry over and apply to my engineering work as well: remaining quick to adapt and under pressure; being a team player, and improving all the time. Aside from coding, you 
-                              would typically find me playing guitar, taking my dog to the beach, and road-tripping through national parks with a backpack and a camera. Spending time outside reminds me that engineering is not just about technology,
-                               it's about creating tools that enable us to discover, explore, and stretch the limits of the possible. I want to build at the intersection of software, data, and discovery — systems that actually matter.
+                            I'm Anthony Ricevuto — a Computer Science student attending California State University, Long Beach, who blends technical problem-solving with creativity and exploration. I build systems at the intersection of data, physics, and intelligence — from predicting satellite-debris risks to detecting anomalies in aircraft before they occur. I am an Avionics Flight Software Engineer with SharkSat, CSULB’s CubeSat team, developing C++ flight software with NASA’s F´ framework, and Founding Software Engineer for the Dirtbags Data Team at Long Beach State Baseball, building data pipelines that parse and analyze TrackMan sensor data to generate reports for coaches. Those baseball tools transform complicated pitch and hit information into simple analytics that inform in-game decisions and evaluations of each team player, melding my baseball foundation with my love for data engineering and analysis. ARES, listed below, is my independent spacecraft flight-software simulator and is separate from my work on SharkSat. It is not the code that makes me different, but the mentality. The discipline, focus, and strategy I learned when I was playing college baseball I carry over and apply to my engineering work as well: remaining quick to adapt and under pressure; being a team player, and improving all the time. Aside from coding, you would typically find me playing guitar, taking my dog to the beach, and road-tripping through national parks with a backpack and a camera. Spending time outside reminds me that engineering is not just about technology, it's about creating tools that enable us to discover, explore, and stretch the limits of the possible. I want to build at the intersection of software, data, and discovery — systems that actually matter.
                            </p>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="about">
+            <div class="container">
+                <h2 class="section-title">Experience</h2>
+                <div class="about-content">
+                    <article class="about-card">
+                        <p class="project-org"><span class="org-name">SharkSat</span> — California State University, Long Beach</p>
+                        <h3 class="project-title">Avionics Flight Software Engineer</h3>
+                        <p class="experience-meta">November 2026 – Present</p>
+                        <div class="project-detail">
+                            <p class="project-detail-label">Skills</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">C++</span>
+                                <span class="tech-tag">F´</span>
+                                <span class="tech-tag">FPP</span>
+                                <span class="tech-tag">Embedded systems</span>
+                                <span class="tech-tag">Spacecraft flight software</span>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            Developing C++ flight software for CSULB’s SharkSat CubeSat using NASA’s F´ framework. Sharing responsibility for the transceiver component, with a focus on command interfaces, telemetry, events, and integration with other spacecraft subsystems.
+                        </p>
+                        <div class="project-detail">
+                            <p class="project-detail-label">Current work</p>
+                            <ul class="project-detail-list">
+                                <li>Designing FPP component interfaces for commands, events, telemetry, parameters, and communication with other spacecraft subsystems</li>
+                                <li>Using a Raspberry Pi Pico 2 and an F´ LED Blinker example as part of hardware onboarding and development</li>
+                                <li>Working in Linux/WSL with Docker, Git, and VS Code</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="about-card">
+                        <p class="project-org">Dirtbags Data Team — Long Beach State Baseball</p>
+                        <h3 class="project-title">Founding Software Engineer</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">pandas</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">Matplotlib</span>
+                            <span class="tech-tag">watchdog</span>
+                            <span class="tech-tag">pytest</span>
+                        </div>
+                        <p class="project-description">
+                            Built the pitching analytics platform that turns raw TrackMan exports into automated, coach-ready PDF reports. The pipeline has processed 12,635 pitches across this season and last season with no manual data handling.
+                        </p>
+                        <div class="project-detail">
+                            <p class="project-detail-label">What I built</p>
+                            <ul class="project-detail-list">
+                                <li>Schema validation and a shared metrics library for whiff rate, contact quality, movement, and a custom inning-success model</li>
+                                <li>A file-drop pipeline that updates pitcher profiles and regenerates postgame, cumulative, and team reports</li>
+                                <li>A Flask upload app so coaches can generate reports without using the command line</li>
+                            </ul>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/anthonyricevuto3-lab/Dirtbags-Data-Team" class="project-link" target="_blank" rel="noopener noreferrer">
+                                GitHub
+                                <span class="arrow">→</span>
+                            </a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -65,6 +123,7 @@
                 <div class="projects-grid">
                     <div class="project-card">
                         <div class="project-number">01</div>
+                        <p class="project-org">Independent project</p>
                         <h3 class="project-title">ARES — Autonomous Resilient Embedded Spacecraft System</h3>
                         <div class="project-tech">
                             <span class="tech-tag">C++20</span>
@@ -73,7 +132,7 @@
                             <span class="tech-tag">GoogleTest</span>
                         </div>
                         <p class="project-description">
-                            Deterministic C++20 spacecraft flight-software simulator focused on fault detection, bounded autonomous recovery, and post-mission replay. It models embedded-style resource limits and runs on a developer workstation. It is a simulator, not flight-certified software.
+                            Independent spacecraft flight-software simulator, separate from my work with SharkSat. It is a deterministic C++20 simulation focused on fault detection, bounded autonomous recovery, and post-mission replay. It models embedded-style resource limits and runs on a developer workstation. It is not flight-certified software, and it is not a spacecraft.
                         </p>
                         <div class="project-detail">
                             <p class="project-detail-label">What I Built</p>
@@ -112,7 +171,7 @@
                             <span class="tech-tag">pytest</span>
                         </div>
                         <p class="project-description">
-                            End-to-end pitching analytics platform that converts raw TrackMan ball-tracking CSVs into automated, coach-ready PDF reports — processing 7,400+ pitches across the 2026 season with zero manual data handling.
+                            End-to-end pitching analytics platform that converts raw TrackMan ball-tracking CSVs into automated, coach-ready PDF reports — processing 12,635 pitches across this season and last season with zero manual data handling.
                         </p>
                         <div class="project-detail">
                             <p class="project-detail-label">What I Built</p>

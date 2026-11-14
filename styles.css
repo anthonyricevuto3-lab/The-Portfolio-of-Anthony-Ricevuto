@@ -78,6 +78,8 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
     max-width: 1400px;
     margin: 0 auto;
 }
@@ -93,6 +95,8 @@ nav {
 
 .nav-links {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
     list-style: none;
     gap: 2.5rem;
 }
@@ -295,6 +299,17 @@ nav {
     color: var(--text-color);
 }
 
+.experience-meta {
+    margin-top: -0.35rem;
+    margin-bottom: 1.25rem;
+    color: rgba(224, 224, 224, 0.7);
+    font-size: 0.95rem;
+}
+
+#experience .about-card {
+    width: min(100%, 800px);
+}
+
 /* Projects Section */
 .projects {
     padding: 8rem 0;
@@ -370,6 +385,11 @@ nav {
     text-transform: uppercase;
     letter-spacing: 0.05em;
     margin-bottom: 0.5rem;
+}
+
+.project-org .org-name {
+    text-transform: none;
+    letter-spacing: 0;
 }
 
 .project-title {
