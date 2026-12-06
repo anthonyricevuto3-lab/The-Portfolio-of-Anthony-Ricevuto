@@ -3,21 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anthony Ricevuto | Portfolio</title>
+    <title>Anthony Ricevuto | Flight Software &amp; Data Engineering</title>
+    <meta name="description" content="Anthony Ricevuto is a CSULB computer science student developing C++ flight software for SharkSat and Python analytics tools for Long Beach State Baseball.">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="stars"></div>
     <div class="stars2"></div>
     <div class="stars3"></div>
-    
+
+    <a class="skip-link" href="#projects">Skip to selected work</a>
+
     <header>
         <nav>
             <div class="logo">AR</div>
             <ul class="nav-links">
-                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Work</a></li>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -25,28 +28,84 @@
 
     <main>
         <section class="hero">
-            <div class="hero-banner">
-                <img src="_MG_2227-PANO.JPG" alt="Road trip panorama" class="hero-banner-image">
-            </div>
             <div class="hero-content">
-                <h1 class="glitch" data-text="Anthony Ricevuto">Anthony Ricevuto</h1>
-                <p class="subtitle">Developer • Creator • Innovator</p>
-                <a href="#projects" class="cta-button">Explore My Work</a>
+                <h1 class="glitch">Anthony Ricevuto</h1>
+                <p class="subtitle">CSULB Computer Science · Flight Software &amp; Data Engineering</p>
+                <p class="hero-lead">I develop C++ flight software with CSULB’s SharkSat CubeSat team and build Python tools for Long Beach State Baseball. The pitching analytics pipeline I built for the Dirtbags has processed 12,635 pitches.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="cta-button">View Projects</a>
+                    <a href="https://github.com/anthonyricevuto3-lab" class="cta-button cta-button-secondary" target="_blank" rel="noopener noreferrer">View GitHub</a>
+                </div>
+                <ul class="hero-links">
+                    <li><a href="https://github.com/anthonyricevuto3-lab" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/anthony-ricevuto-mle/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="mailto:AnthonyRicevuto3@gmail.com">Email</a></li>
+                </ul>
             </div>
         </section>
 
-        <section id="about" class="about">
+        <section id="projects" class="projects">
             <div class="container">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content">
-                    <div class="profile-image-container">
-                        <img src="IMG_3967.jpg" alt="Anthony Ricevuto" class="profile-image">
-                    </div>
-                    <div class="about-card">
-                        <p class="bio-text">
-                            I'm Anthony Ricevuto — a Computer Science student attending California State University, Long Beach, who blends technical problem-solving with creativity and exploration. I build systems at the intersection of data, physics, and intelligence — from predicting satellite-debris risks to detecting anomalies in aircraft before they occur. I am an Avionics Flight Software Engineer with SharkSat, CSULB’s CubeSat team, developing C++ flight software with NASA’s F´ framework, and Founding Software Engineer for the Dirtbags Data Team at Long Beach State Baseball, building data pipelines that parse and analyze TrackMan sensor data to generate reports for coaches. Those baseball tools transform complicated pitch and hit information into simple analytics that inform in-game decisions and evaluations of each team player, melding my baseball foundation with my love for data engineering and analysis. ARES, listed below, is my independent spacecraft flight-software simulator and is separate from my work on SharkSat. It is not the code that makes me different, but the mentality. The discipline, focus, and strategy I learned when I was playing college baseball I carry over and apply to my engineering work as well: remaining quick to adapt and under pressure; being a team player, and improving all the time. Aside from coding, you would typically find me playing guitar, taking my dog to the beach, and road-tripping through national parks with a backpack and a camera. Spending time outside reminds me that engineering is not just about technology, it's about creating tools that enable us to discover, explore, and stretch the limits of the possible. I want to build at the intersection of software, data, and discovery — systems that actually matter.
-                           </p>
-                    </div>
+                <h2 class="section-title">Selected Work</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <p class="project-org">Independent project</p>
+                        <h3 class="project-title">ARES — Spacecraft Flight Software Simulator</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">C++20</span>
+                            <span class="tech-tag">CMake</span>
+                            <span class="tech-tag">GoogleTest</span>
+                        </div>
+                        <p class="project-description">ARES is an independent C++20 spacecraft flight software simulator I built to test how a spacecraft might detect faults and recover from them. It schedules navigation, health, and communications tasks, monitors deadlines, and exercises recovery scenarios such as switching to a backup GPS or restarting a navigation worker. A bounded binary flight recorder captures mission events, and a separate replay tool checks the recording offline.</p>
+                        <div class="project-detail">
+                            <p class="project-detail-label">Full name</p>
+                            <p class="project-note">Autonomous Resilient Embedded Spacecraft System. This simulator is separate from my SharkSat team work. It is not a spacecraft, and it is not flight-qualified software.</p>
+                        </div>
+                        <div class="project-detail">
+                            <p class="project-detail-label">GPS failover</p>
+                            <p class="project-note">The primary GPS stops updating, ARES switches to the backup, and recovery is verified after three usable backup samples.</p>
+                        </div>
+                        <div class="project-detail">
+                            <p class="project-detail-label">v1.0.0 measured results</p>
+                            <ul class="result-pills">
+                                <li>312 passing CTest cases</li>
+                                <li>85.7% line coverage</li>
+                            </ul>
+                            <p class="project-note">Those figures are from the <a href="https://github.com/anthonyricevuto3-lab/ares/blob/main/docs/assurance/VERIFICATION_REPORT.md" target="_blank" rel="noopener noreferrer">v1.0.0 verification report</a>. The report is an educational alignment with selected NASA software engineering and assurance practices. It is not NASA IV&amp;V, NASA endorsement, or flight qualification.</p>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/anthonyricevuto3-lab/ares" class="project-link" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow">→</span></a>
+                            <a href="https://github.com/anthonyricevuto3-lab/ares/blob/main/docs/DEMO.md#demo-2-gps-autonomous-recovery" class="project-link project-link-secondary" target="_blank" rel="noopener noreferrer">GPS failover walkthrough <span class="arrow">→</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <p class="project-org">Long Beach State Baseball</p>
+                        <h3 class="project-title">Dirtbags Data Team</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">pandas</span>
+                            <span class="tech-tag">Matplotlib</span>
+                        </div>
+                        <p class="result-stat">12,635 pitches processed</p>
+                        <p class="project-description">Across this season and last season, the pipeline validates TrackMan exports, calculates pitching metrics, and automatically generates coach-ready PDFs. The linked instructions show the command-line report generator.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/anthonyricevuto3-lab/Dirtbags-Data-Team" class="project-link" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow">→</span></a>
+                            <a href="https://github.com/anthonyricevuto3-lab/Dirtbags-Data-Team/blob/main/docs/QUICK_START.md" class="project-link project-link-secondary" target="_blank" rel="noopener noreferrer">CLI instructions <span class="arrow">→</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card project-card-wide">
+                        <h3 class="project-title">Pre-Flight Anomaly Detection</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Azure Functions</span>
+                        </div>
+                        <p class="project-description">An aircraft-sensor detector that flags unusual RPM, temperature, pressure, and voltage readings with the median and Median Absolute Deviation. A single request accepts up to 10,000 readings. The published demo page calls a localhost address, so this card links to the source only.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/anthonyricevuto3-lab/Pre-Flight-Anomaly-Detection" class="project-link" target="_blank" rel="noopener noreferrer">Source <span class="arrow">→</span></a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -59,181 +118,39 @@
                         <p class="project-org"><span class="org-name">SharkSat</span> — California State University, Long Beach</p>
                         <h3 class="project-title">Avionics Flight Software Engineer</h3>
                         <p class="experience-meta">November 2026 – Present</p>
-                        <div class="project-detail">
-                            <p class="project-detail-label">Skills</p>
-                            <div class="project-tech">
-                                <span class="tech-tag">C++</span>
-                                <span class="tech-tag">F´</span>
-                                <span class="tech-tag">FPP</span>
-                                <span class="tech-tag">Embedded systems</span>
-                                <span class="tech-tag">Spacecraft flight software</span>
-                            </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">F´</span>
+                            <span class="tech-tag">FPP</span>
                         </div>
-                        <p class="project-description">
-                            Co-leading development of the transceiver software component for CSULB's student CubeSat project. Working alongside a fellow component lead to coordinate tasks, plan development, and contribute to flight software implementation using C++ and NASA's F' (F Prime) framework.
-                        </p>
-                        <div class="project-detail">
-                            <p class="project-detail-label">Current work</p>
-                            <ul class="project-detail-list">
-                                <li>Designing FPP component interfaces for commands, events, telemetry, parameters, and communication with other spacecraft subsystems</li>
-                                <li>Working in Linux/WSL with Docker, Git, and VS Code</li>
-                            </ul>
-                        </div>
+                        <p class="project-description">Sharing responsibility for the F´ transceiver component with a fellow component lead. I am designing the command, event, telemetry, and subsystem interfaces for CSULB’s student CubeSat. The software is in progress. It has not launched, and it is not flight-qualified.</p>
                     </article>
                     <article class="about-card">
                         <p class="project-org">Dirtbags Data Team — Long Beach State Baseball</p>
                         <h3 class="project-title">Founding Software Engineer</h3>
                         <div class="project-tech">
                             <span class="tech-tag">Python</span>
-                            <span class="tech-tag">pandas</span>
                             <span class="tech-tag">Flask</span>
-                            <span class="tech-tag">Matplotlib</span>
-                            <span class="tech-tag">watchdog</span>
                             <span class="tech-tag">pytest</span>
                         </div>
-                        <p class="project-description">
-                            Built the pitching analytics platform that turns raw TrackMan exports into automated, coach-ready PDF reports. The pipeline has processed 12,635 pitches across this season and last season with no manual data handling.
-                        </p>
-                        <div class="project-detail">
-                            <p class="project-detail-label">What I built</p>
-                            <ul class="project-detail-list">
-                                <li>Schema validation and a shared metrics library for whiff rate, contact quality, movement, and a custom inning-success model</li>
-                                <li>A file-drop pipeline that updates pitcher profiles and regenerates postgame, cumulative, and team reports</li>
-                                <li>A Flask upload app so coaches can generate reports without using the command line</li>
-                            </ul>
-                        </div>
+                        <p class="project-description">The same pitching pipeline has processed 12,635 pitches across this season and last season. Coaches can also generate reports from a local Flask uploader, without using the command line.</p>
                         <div class="project-links">
-                            <a href="https://github.com/anthonyricevuto3-lab/Dirtbags-Data-Team" class="project-link" target="_blank" rel="noopener noreferrer">
-                                GitHub
-                                <span class="arrow">→</span>
-                            </a>
+                            <a href="https://github.com/anthonyricevuto3-lab/Dirtbags-Data-Team" class="project-link" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow">→</span></a>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <section id="projects" class="projects">
-            <div class="projects-background">
-                <img src="_MG_1802_Original.jpg" alt="Stars background" class="projects-bg-image">
-            </div>
+        <section id="about" class="about">
             <div class="container">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-number">01</div>
-                        <p class="project-org">Independent project</p>
-                        <h3 class="project-title">ARES — Autonomous Resilient Embedded Spacecraft System</h3>
-                        <div class="project-tech">
-                            <span class="tech-tag">C++20</span>
-                            <span class="tech-tag">CMake</span>
-                            <span class="tech-tag">FDIR</span>
-                            <span class="tech-tag">GoogleTest</span>
-                        </div>
-                        <p class="project-description">
-                            Independent spacecraft flight-software simulator, separate from my work with SharkSat. It is a deterministic C++20 simulation focused on fault detection, bounded autonomous recovery, and post-mission replay. It models embedded-style resource limits and runs on a developer workstation. It is not flight-certified software, and it is not a spacecraft.
-                        </p>
-                        <div class="project-detail">
-                            <p class="project-detail-label">What I Built</p>
-                            <ul class="project-detail-list">
-                                <li>Periodic navigation, health, and communications tasks with deadline monitoring, FDIR, and SafeMode</li>
-                                <li>Chaos fault injection, primary-to-backup GPS failover, and navigation restart verified before recovery counts as success</li>
-                                <li>Binary flight recorder with CRC and an offline <code>ares-replay</code> tool that checks recorded mission history</li>
-                            </ul>
-                        </div>
-                        <div class="project-detail">
-                            <p class="project-detail-label">Results</p>
-                            <ul class="project-detail-list">
-                                <li>Version 1.0 with named fault scenarios, bounded flight-state tables, and deterministic campaign tests</li>
-                                <li>CI on Linux and Windows with clang-format, clang-tidy, and AddressSanitizer / UndefinedBehaviorSanitizer</li>
-                                <li>Educational alignment with selected NASA software engineering and assurance practices — not NASA certification or flight qualification</li>
-                            </ul>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/anthonyricevuto3-lab/ares" class="project-link" target="_blank" rel="noopener noreferrer">
-                                GitHub
-                                <span class="arrow">→</span>
-                            </a>
-                        </div>
+                <h2 class="section-title">About</h2>
+                <div class="about-content">
+                    <div class="profile-image-container">
+                        <img src="IMG_3967.jpg" alt="Anthony Ricevuto" class="profile-image" width="350" height="350" loading="lazy" decoding="async">
                     </div>
-
-                    <div class="project-card">
-                        <div class="project-number">02</div>
-                        <h3 class="project-title">Pre-Flight Anomaly Detection</h3>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Azure Functions</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">pytest</span>
-                        </div>
-                        <p class="project-description">
-                            Deployed Azure Function API that flags anomalous aircraft sensor readings using median and Median Absolute Deviation (MAD) statistics, with a public demo frontend and structured JSON responses. Engineered to align with NASA software engineering requirements — NPR 7150.2, NASA-STD-8739.8, NASA Secure Coding guidance, and the NASA/JPL Power of Ten rules.
-                        </p>
-                        <div class="project-detail">
-                            <p class="project-detail-label">What I Built</p>
-                            <ul class="project-detail-list">
-                                <li>REST API processing up to 10,000 readings per request on RPM, temperature, pressure, and voltage</li>
-                                <li>Modular Python package with transport-agnostic anomaly detection logic</li>
-                                <li>NASA-aligned engineering docs with traceable requirements, secure-coding controls, and a compliance matrix</li>
-                                <li>Demo frontend and CI gates for linting, type checking, and unit tests</li>
-                            </ul>
-                        </div>
-                        <div class="project-detail">
-                            <p class="project-detail-label">Results</p>
-                            <ul class="project-detail-list">
-                                <li>Live deployed Azure Function with working public demo</li>
-                                <li>Returns normal operating ranges, summary stats, and flagged anomalies per feature</li>
-                            </ul>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://anthonyricevuto3-lab.github.io/Pre-Flight-Anomaly-Detection/" class="project-link" target="_blank" rel="noopener noreferrer">
-                                Live Demo
-                                <span class="arrow">→</span>
-                            </a>
-                            <a href="https://github.com/anthonyricevuto3-lab/Pre-Flight-Anomaly-Detection" class="project-link project-link-secondary" target="_blank" rel="noopener noreferrer">
-                                GitHub
-                                <span class="arrow">→</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-number">03</div>
-                        <h3 class="project-title">Space Debris Risk Assessment</h3>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Flask</span>
-                            <span class="tech-tag">SGP4</span>
-                            <span class="tech-tag">scikit-learn</span>
-                        </div>
-                        <p class="project-description">
-                            Hybrid physics and ML system that ingests CelesTrak TLE data, propagates orbits with SGP4, and outputs ranked reentry risk scores via a modular Flask REST API and dashboard.
-                        </p>
-                        <div class="project-detail">
-                            <p class="project-detail-label">What I Built</p>
-                            <ul class="project-detail-list">
-                                <li>Flask backend with separated routes, services, models, TLE caching, and API validation</li>
-                                <li>Ensemble ML pipeline (Random Forest, Gradient Boosting, Neural Networks) over SGP4-derived features</li>
-                                <li>Batch processing for 598+ debris objects from the Cosmos 2251 catalog</li>
-                            </ul>
-                        </div>
-                        <div class="project-detail">
-                            <p class="project-detail-label">Results</p>
-                            <ul class="project-detail-list">
-                                <li>Single-satellite analysis in under 100 ms; full debris-group processing in under 2 minutes</li>
-                                <li>Demonstrates how orbital telemetry converts into ranked risk scores from real TLE data</li>
-                            </ul>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://space-debris-risk-assessment.com/" class="project-link" target="_blank" rel="noopener noreferrer">
-                                Live Demo
-                                <span class="arrow">→</span>
-                            </a>
-                            <a href="https://github.com/anthonyricevuto3-lab/Space-Debris-Risk-Assessment" class="project-link project-link-secondary" target="_blank" rel="noopener noreferrer">
-                                GitHub
-                                <span class="arrow">→</span>
-                            </a>
-                        </div>
+                    <div class="about-card">
+                        <p class="bio-text">I’m a computer science student at California State University, Long Beach. I played college baseball, so I build tools a coach can use between innings instead of another spreadsheet to wrestle with. That same habit — stay clear under pressure and make the next step obvious — is how I write software.</p>
                     </div>
                 </div>
             </div>
@@ -241,21 +158,22 @@
 
         <section id="contact" class="contact">
             <div class="container">
-                <h2 class="section-title">Get In Touch</h2>
+                <h2 class="section-title">Contact</h2>
                 <div class="contact-content">
-                    <p class="contact-text">Interested in hiring me or have a question?</p>
-                    <a href="mailto:AnthonyRicevuto3@gmail.com" class="contact-button">Contact Me</a>
-                    <div class="contact-links">
-                        <p class="contact-email">📧 <a href="mailto:AnthonyRicevuto3@gmail.com">AnthonyRicevuto3@gmail.com</a></p>
-                        <p class="contact-linkedin">💼 <a href="https://www.linkedin.com/in/anthony-ricevuto-mle/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p>
-                    </div>
+                    <p class="contact-text">Looking for a summer 2027 intern?</p>
+                    <a href="mailto:AnthonyRicevuto3@gmail.com" class="contact-button">Email me</a>
+                    <ul class="hero-links contact-inline">
+                        <li><a href="https://github.com/anthonyricevuto3-lab" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/anthony-ricevuto-mle/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="mailto:AnthonyRicevuto3@gmail.com">AnthonyRicevuto3@gmail.com</a></li>
+                    </ul>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 Anthony Ricevuto. All rights reserved.</p>
+        <p>&copy; 2026 Anthony Ricevuto</p>
     </footer>
 </body>
 </html>
