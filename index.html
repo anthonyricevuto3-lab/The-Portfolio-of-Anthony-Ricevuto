@@ -101,9 +101,22 @@
                             <span class="tech-tag">Python</span>
                             <span class="tech-tag">Azure Functions</span>
                         </div>
-                        <p class="project-description">An aircraft-sensor detector that flags unusual RPM, temperature, pressure, and voltage readings with the median and Median Absolute Deviation. A single request accepts up to 10,000 readings. The published demo page calls a localhost address, so this card links to the source only.</p>
+                        <p class="project-description">An Azure Functions API classifies unordered RPM, temperature, pressure, and voltage readings with a median and Median Absolute Deviation model, and an offline benchmark compares that detector with Isolation Forest and a causal persistence rule on seeded synthetic flights. Faults are injected only after a run-level train/val/test split, models fit on nominal training runs, and the alert threshold is chosen on validation under a fixed false-alert budget before the test set is scored. On a fresh held-out corpus (seed 20261205, 10 clean test hours), pointwise MAD detected 0 of 200 freezes that stayed inside the normal range, while a 20-second persistence rule chosen on validation detected 200 of 200; combined with MAD, that recall cost 4 false-alert episodes (0.400 per hour). Every score is a seeded synthetic comparison, not operational aircraft performance or a flight-test result.</p>
                         <div class="project-links">
                             <a href="https://github.com/anthonyricevuto3-lab/Pre-Flight-Anomaly-Detection" class="project-link" target="_blank" rel="noopener noreferrer">Source <span class="arrow">→</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card project-card-wide">
+                        <h3 class="project-title">Space Debris Risk Assessment</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">SGP4</span>
+                        </div>
+                        <p class="project-description">Propagated archived COSMOS 2251 debris element sets with SGP4 and measured how far an older catalog estimate disagrees with a later catalog estimate for the same object. Across 347 debris objects and 3,469 consecutive pairs from Internet Archive captures of CelesTrak (2009–2015), the median disagreement grows from about 0.2 km under one day to thousands of kilometers past six months. One public example, NORAD 33757, is 199 days and 45.4 km, almost entirely along-track. That result is catalog-versus-catalog disagreement in kilometers, not an error against truth, not a confidence interval, and not a certified flight product.</p>
+                        <div class="project-links">
+                            <a href="https://space-debris-risk-assessment.com/" class="project-link" target="_blank" rel="noopener noreferrer">Live Demo <span class="arrow">→</span></a>
+                            <a href="https://github.com/anthonyricevuto3-lab/Space-Debris-Risk-Assessment" class="project-link project-link-secondary" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow">→</span></a>
                         </div>
                     </article>
                 </div>
